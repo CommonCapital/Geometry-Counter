@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Local experiment outputs (solution.csv is committed on purpose)
+outputs/
+*.log
+
+# Images are large (~670 MB); see data/README.md
+data/train/
+data/test/
